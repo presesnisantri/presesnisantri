@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:0EA5E9&height=230&section=header&text=Preses%20Nisantri&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Web%20Developer%20%7C%20Building%20useful%20digital%20experiences&descAlignY=60&descSize=15" alt="Kawan Santri — Web Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:0EA5E9&height=230&section=header&text=Kawan%20Santri&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Web%20Developer%20%7C%20Building%20useful%20digital%20experiences&descAlignY=60&descSize=15" alt="Kawan Santri — Web Developer" />
 
 ### Halo, Kawan Santri 👋
 
