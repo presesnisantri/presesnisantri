@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:0EA5E9&height=230&section=header&text=Preses%20Nisantri&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Web%20Developer%20%7C%20Building%20useful%20digital%20experiences&descAlignY=60&descSize=15" alt="Preses Nisantri — Web Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:172554,100:0EA5E9&height=230&section=header&text=Preses%20Nisantri&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Web%20Developer%20%7C%20Building%20useful%20digital%20experiences&descAlignY=60&descSize=15" alt="Kawan Santri — Web Developer" />
 
 ### Halo, Kawan Santri 👋
 
@@ -38,7 +38,7 @@ Saya membangun aplikasi web yang rapi, bermanfaat, dan menyelesaikan kebutuhan n
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=presesnisantri&show_icons=true&hide_border=true&bg_color=0B1020&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" alt="Statistik GitHub Preses Nisantri" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=presesnisantri&show_icons=true&hide_border=true&bg_color=0B1020&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" alt="Statistik GitHub Kawan Santri" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=presesnisantri&layout=compact&hide_border=true&bg_color=0B1020&title_color=38BDF8&text_color=CBD5E1" alt="Bahasa pemrograman yang paling sering digunakan" />
 
 </div>
